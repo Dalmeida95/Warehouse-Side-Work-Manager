@@ -1,14 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Warehouse Side-Work Manager
 
-# Run and deploy your AI Studio app
+## About This Project
+The Warehouse Side-Work Manager is a specialized automation tool designed to streamline the assignment of supplemental tasks in high-volume warehouse environments. This application replaces manual, time-consuming tracking with an automated, data-driven approach to workforce management.
 
-This contains everything you need to run your app locally.
+By integrating performance and attendance metrics, the system provides managers with instant visibility into which employees are eligible for side-work opportunities each day. This ensures fair distribution of work, minimizes administrative overhead, and maximizes operational efficiency.
 
-View your app in AI Studio: https://ai.studio/apps/13fe830d-b84e-445d-8f5c-e54c462cc0ee
+## Key Features
+- Eligibility Automation: Automatically filters personnel based on customizable daily performance criteria and attendance data.
+- Operational Efficiency: Eliminates manual spreadsheet lookups and potential human error, allowing leadership to focus on floor management.
+- Data-Driven Decision Making: Provides a clear, real-time interface for assigning resources quickly and accurately to meet daily throughput targets.
 
-## Run Locally
+## Technical Stack
+- Languages & Frameworks: TypeScript, HTML5, CSS3, JSON
+- Data Integration: Automated import pipelines for shift attendance and performance metrics.
+- Visualization: Intuitive web-based interface for real-time eligibility monitoring.
+
+## How to Run Locally
 
 **Prerequisites:**  Node.js
 
@@ -18,3 +25,5 @@ View your app in AI Studio: https://ai.studio/apps/13fe830d-b84e-445d-8f5c-e54c4
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+ ### Built with the assistance of AI in development and optimization.
