@@ -1,0 +1,6 @@
+{
+  "name": "Warehouse Rotation Manager",
+  "description": "Enterprise tool for managing warehouse employee rotation assignments based on production performance, attendance, and historical rotation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
